@@ -1,12 +1,19 @@
-# Hello, I'm Nelson Luís Mussa, a software developer and computer network engineer who creates programming and technology content! 
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=00bfbf&height=120&section=header"/>
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00bfbf&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+MY+NAME+is+Nelson+Luís+Mussa;Be+Welcome!+:%29)](https://git.io/typing-svg) 
+
+<div align="center">  
+  <img width="49%" height="195px" src="https://github-stats-extended.vercel.app/api?username=nelsonluismussa&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="nelsonluis-mussa github stats"/> 
+  <img width="41%" height="195px" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nelsonluismussa&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
+</div>
+
+
 <!--
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nelsonluismussa&layout=compact)](https://github.com/nelsonluismussa/github-readme-stats&layout=compact)
 -->
-<p align="center">I ❤️ solve big challenges using technology. <br><br> From backend development using Django to frontend development, <strong>passionate about discovering new things</strong> and using them to create high-quality solutions. Today I'm a <strong>mid-level full stack developer</strong> focused on web development.
+<p align="center">I ❤️ solve big challenges using technology. <br>
 </p>&nbsp;
 
- 
- &nbsp;
  &nbsp;
 
  
